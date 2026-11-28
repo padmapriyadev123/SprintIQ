@@ -1,0 +1,67 @@
+/* ==========================================================================
+   SprintIQ theme: the ONE place for brand colors.
+   Paste this into src/index.css (replace the Vite starter :root variables and
+   the prefers-color-scheme block). Light is the default; dark applies when
+   the theme system sets data-theme="dark" (or a ".dark" class) on <html>.
+   ========================================================================== */
+
+:root,
+[data-theme="light"],
+.light {
+  --primary: #E85D8F;
+  --primary-dark: #D94A7A;
+  --primary-light: #FCE7F0;
+  --primary-soft: #FFF5F8;      /* very light pink */
+  --on-primary: #FFFFFF;
+
+  --page-bg: #FFF8FA;
+  --sidebar-bg: #FFF5F8;
+  --card-bg: #FFFFFF;
+  --border: #F3CAD9;
+
+  --text: #2D1F26;
+  --muted: #7A6570;
+  --pink-text: #D94A7A;         /* pink used for text on light surfaces */
+
+  --success: #22A06B;
+  --warning: #D99A00;
+  --error: #D64545;
+  --error-bg: #FDECEC;
+
+  --shadow: 0 1px 3px rgba(232, 93, 143, 0.10), 0 4px 12px rgba(45, 31, 38, 0.04);
+
+  color-scheme: light;
+}
+
+[data-theme="dark"],
+.dark {
+  --primary: #E85D8F;
+  --primary-dark: #D94A7A;
+  --primary-light: #4A2635;
+  --primary-soft: #35202B;
+  --on-primary: #FFFFFF;
+
+  --page-bg: #1F1118;
+  --sidebar-bg: #24141D;
+  --card-bg: #2C1923;
+  --border: #51303E;
+
+  --text: #FFF1F5;
+  --muted: #C5A9B5;
+  --pink-text: #FFD6E4;
+
+  --success: #34C48A;
+  --warning: #F0B429;
+  --error: #F07070;
+  --error-bg: #3A1D26;
+
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.35), 0 4px 12px rgba(0, 0, 0, 0.20);
+
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+}

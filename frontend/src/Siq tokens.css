@@ -1,0 +1,71 @@
+/* SprintIQ design tokens: import ONCE, before App.css (e.g. in main.jsx: import "./siq-tokens.css"). */
+:root {
+  /* Brand */
+  --siq-primary: #4F46E5;
+  --siq-primary-dark: #3730A3;
+  --siq-blue: #2563EB;
+  --siq-cyan: #06B6D4;
+  --siq-primary-soft: rgba(79, 70, 229, 0.10);
+  --siq-primary-ring: rgba(79, 70, 229, 0.25);
+
+  /* Surfaces */
+  --siq-bg: #F7F9FC;
+  --siq-sidebar: #F8FAFC;
+  --siq-card: #FFFFFF;
+  --siq-hover: #F1F5F9;
+  --siq-border: #E2E8F0;
+
+  /* Text */
+  --siq-heading: #0F172A;
+  --siq-text: #334155;
+  --siq-muted: #64748B;
+
+  /* Status */
+  --siq-success: #10B981;
+  --siq-warning: #F59E0B;
+  --siq-danger: #EF4444;
+
+  /* Shape */
+  --siq-radius: 12px;
+  --siq-radius-sm: 9px;
+  --siq-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+
+  /* Type */
+  --siq-font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Legacy aliases so existing components pick up the new palette
+     without editing every file. Remove once all files use --siq-*. */
+  --bg: var(--siq-bg);
+  --sidebar: var(--siq-sidebar);
+  --card: var(--siq-card);
+  --card-hover: var(--siq-hover);
+  --border: var(--siq-border);
+  --text: var(--siq-text);
+  --muted: var(--siq-muted);
+}
+
+.dark,
+[data-theme="dark"] {
+  --siq-primary: #6366F1;
+  --siq-primary-dark: #A5B4FC;
+  --siq-primary-soft: rgba(99, 102, 241, 0.16);
+  --siq-primary-ring: rgba(99, 102, 241, 0.35);
+
+  --siq-bg: #0B1120;
+  --siq-sidebar: #0F172A;
+  --siq-card: #111A2E;
+  --siq-hover: #1A2440;
+  --siq-border: #24304D;
+
+  --siq-heading: #F1F5F9;
+  --siq-text: #CBD5E1;
+  --siq-muted: #94A3B8;
+
+  --siq-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+body {
+  font-family: var(--siq-font);
+  background: var(--siq-bg);
+  color: var(--siq-text);
+}
